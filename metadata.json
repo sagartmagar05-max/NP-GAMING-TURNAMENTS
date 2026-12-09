@@ -1,0 +1,6 @@
+{
+  "name": "Nepali Adda Pulse — Fitness & Arena",
+  "description": "Dark-themed fitness tracker monitoring daily steps and heart rate alongside esports tournaments, FreeFire top-ups, QR deposits, and screenshot proof verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
